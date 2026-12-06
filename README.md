@@ -10,8 +10,10 @@ I'm a Front-End Engineer focused on building and maintaining web applications wi
 - **State & Reactivity:** Angular Signals, RxJS
 - **UI:** Angular Material, PrimeNG, Bootstrap, Tailwind CSS
 - **Web:** HTML, CSS, SCSS, Responsive Design, RTL/LTR
-- **Integration:** REST APIs, HTTP Interceptors, Authentication
-- **Tools:** Git, Karma, Jasmine, Sentry, SonarCloud
+- **Backend:** Node.js, Express.js, REST API development
+- **Database & CMS:** PostgreSQL, Prisma, Directus
+- **API Integration:** HTTP Interceptors, Authentication
+- **Tools & Testing:** Git, Karma, Jasmine, Sentry, SonarCloud
 
 ### Areas of Interest
 
@@ -19,11 +21,14 @@ I'm a Front-End Engineer focused on building and maintaining web applications wi
 - Reactive state management with Signals and RxJS
 - Change detection and frontend performance
 - Reusable components and maintainable code
+- Backend integration, API design, and data modelling
 - Clean code and practical software design
 
 ### A little about my work
 
-I work on business web applications, shared frontend components, API integrations, and the gradual modernisation of Angular applications. I’m also interested in making complex frontend codebases easier to understand, maintain, and extend.
+My main focus is frontend engineering, where I work on business web applications, shared components, API integrations, and the gradual modernisation of Angular applications.
+
+I also have hands-on experience across the backend, working with Node.js and Express, PostgreSQL and Prisma, and Directus for API and content-management workflows. This helps me understand and work across the application stack, from the user interface to data and API layers.
 
 ### Connect
 
