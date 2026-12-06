@@ -15,6 +15,13 @@ I'm a Front-End Engineer focused on building and maintaining web applications wi
 - **API Integration:** HTTP Interceptors, Authentication
 - **Tools & Testing:** Git, Karma, Jasmine, Sentry, SonarCloud
 
+### AI-Assisted Development
+
+- **AI Tools:** Cursor, ChatGPT, Claude, Google Antigravity, Bolt
+- **Development Workflow:** AI-assisted coding, debugging, refactoring, code exploration, and documentation
+- **Prototyping:** Using AI tools to explore ideas and speed up initial implementations
+- **Code Review:** Reviewing, validating, testing, and adapting AI-generated code before integrating it into applications
+
 ### Areas of Interest
 
 - Angular architecture and application modernisation
