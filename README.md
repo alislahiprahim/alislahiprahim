@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hi, I'm Ali Salah Ibrahim 👋
 
-<!--
-**alislahiprahim/alislahiprahim** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Front-End Engineer | Angular | TypeScript**
 
-Here are some ideas to get you started:
+I'm a Front-End Engineer focused on building and maintaining web applications with Angular and TypeScript. I enjoy working on application architecture, improving existing codebases, and solving practical challenges around state management, performance, and maintainability.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Technologies
+
+- **Frontend:** Angular, TypeScript, JavaScript, RxJS
+- **State & Reactivity:** Angular Signals, RxJS
+- **UI:** Angular Material, PrimeNG, Bootstrap, Tailwind CSS
+- **Web:** HTML, CSS, SCSS, Responsive Design, RTL/LTR
+- **Integration:** REST APIs, HTTP Interceptors, Authentication
+- **Tools:** Git, Karma, Jasmine, Sentry, SonarCloud
+
+### Areas of Interest
+
+- Angular architecture and application modernisation
+- Reactive state management with Signals and RxJS
+- Change detection and frontend performance
+- Reusable components and maintainable code
+- Clean code and practical software design
+
+### A little about my work
+
+I work on business web applications, shared frontend components, API integrations, and the gradual modernisation of Angular applications. I’m also interested in making complex frontend codebases easier to understand, maintain, and extend.
+
+### Connect
+
+- [LinkedIn](https://www.linkedin.com/in/ali-slah-18aa4a151)
+- [Email](mailto:alislahiprahim99@gmail.com)
+- [GitHub](https://github.com/alislahiprahim)
